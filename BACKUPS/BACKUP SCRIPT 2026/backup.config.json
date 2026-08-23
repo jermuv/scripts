@@ -1,0 +1,6 @@
+{
+  "sourcePath": "C:\\SOURCE",
+  "destinationPath": "C:\\BACKUP",
+  "logEnabled": true,
+  "logPath": "C:\\BACKUP\\backup.log"
+}
